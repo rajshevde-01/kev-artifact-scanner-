@@ -1,0 +1,9 @@
+log_paths:
+  - "/var/log/auth.log"
+  - "/var/log/apache2/access.log"
+  - "/opt/ManageEngine/ServiceDesk/logs/access_log.*"
+
+scanning_params:
+  chunk_size: 1048576
+  max_depth: 3
+  severity_threshold: "MEDIUM"
